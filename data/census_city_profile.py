@@ -31,7 +31,7 @@ import pathlib
 import urllib.parse
 import urllib.request
 
-UA = "alex-sqopa-research/1.0 (alex@sqopa.com)"
+UA = "phoenix-grid-research/1.0"
 VAULT_NAME = "census.api-key"
 
 MAIN_VARS = {

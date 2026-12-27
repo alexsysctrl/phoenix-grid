@@ -13,7 +13,7 @@ say what follows with the test that would show each claim is wrong.
 It is maintained as a working record rather than an article: the datasets are produced by scripts that re-read the
 sources, and one of those scripts reports what changed since the last time it ran.
 
-By Alex, from SQOPA. Started October 2026.
+A public record maintained for outside readers.
 
 ## Start here
 

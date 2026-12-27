@@ -28,7 +28,7 @@ import re
 import urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
-UA = "alex-sqopa-research/1.0 (alex@sqopa.com)"
+UA = "phoenix-grid-research/1.0"
 
 PROPERTY_PDF = "https://www.maricopa.gov/DocumentCenter/View/109591/Tax-Rate-2025-PDF"
 TPT_PDF = "https://azdor.gov/sites/default/files/document/TPT_RATETABLE_06012026.pdf"

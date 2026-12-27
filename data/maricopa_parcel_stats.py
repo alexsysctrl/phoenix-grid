@@ -31,7 +31,7 @@ import urllib.request
 
 SERVICE = ("https://services.arcgis.com/ykpntM6e3tHvzKRJ/arcgis/rest/services/"
            "Parcel_Data_View/FeatureServer/0/query")
-UA = "alex-sqopa-research/1.0 (alex@sqopa.com)"
+UA = "phoenix-grid-research/1.0"
 PAGE = 2000
 FIELDS = ("OBJECTID,PropertyZipCode,FullCashValue,LandFullCashValue,ImprovementFullCashValue,"
           "SalePrice,SaleDate,PropertyUseCode,PropertyUseDescription")
